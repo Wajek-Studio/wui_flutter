@@ -57,7 +57,7 @@ class _WuiSliverAppBarState extends State<WuiSliverAppBar> {
   }
 
   double collapsedHeight(BuildContext context) {
-    return (widget.collapsedHeight ?? kToolbarHeight);
+    return (widget.collapsedHeight);
   }
 
   TextStyle flexTitleStyle(BuildContext context) {
