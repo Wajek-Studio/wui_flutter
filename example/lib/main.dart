@@ -1,4 +1,4 @@
-import 'package:example/features/main/main_page_view.dart';
+import 'package:example/features/login/login_form_page.dart';
 import 'package:flutter/material.dart';
 import 'package:wui_flutter/wui_flutter.dart';
 
@@ -17,11 +17,13 @@ class _MyAppState extends State<MyApp> {
 
   @override
   Widget build(BuildContext context) {  
+    var textTheme = ThemeData().textTheme;
+
     return MaterialApp(
-      theme: WuiTheme.light(context, primaryColor: Colors.blue),
-      darkTheme: WuiTheme.dark(context, primaryColor: Colors.blue),
+      theme: WuiDefaultTheme(textTheme).light(),
+      darkTheme: WuiDefaultTheme(textTheme).dark(),
       title: 'Flutter Demo',
-      home: const MainpageView()
+      home: const LoginFormPage()
     );
   }
 }

@@ -19,8 +19,7 @@ library wui;
 
 // start new era
 export 'utils/responsive.dart';
-
-export 'themes/themes.dart';
+export 'themes/default.dart';
 
 // export 'styles/theme.dart';
 export 'styles/typography.dart';

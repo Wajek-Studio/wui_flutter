@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:wui_flutter/themes/default.dart';
 import 'package:wui_flutter/wui_flutter.dart';
 
 class WuiApp extends StatelessWidget {
@@ -7,15 +8,27 @@ class WuiApp extends StatelessWidget {
   final Widget? home;
   final Color? primaryColor;
 
-  const WuiApp({super.key, this.title, this.home, this.primaryColor});
+  final ThemeData? theme;
+  final ThemeData? darkTheme;
+
+  const WuiApp({
+    super.key, 
+    this.title, 
+    this.home, 
+    this.primaryColor,
+    this.theme,
+    this.darkTheme
+  });
 
   @override
   Widget build(BuildContext context) {
+    var defaultTextTheme = ThemeData().textTheme;
+
     return MaterialApp(
       title: title ?? "",
       home: home,
-      theme: WuiTheme.light(context, primaryColor: primaryColor),
-      darkTheme: WuiTheme.dark(context, primaryColor: primaryColor)
+      theme: theme ?? WuiDefaultTheme(defaultTextTheme).light(),
+      darkTheme: darkTheme ?? WuiDefaultTheme(defaultTextTheme).light()
     );
   }
 
