@@ -19,10 +19,9 @@ class _MyAppState extends State<MyApp> {
   Widget build(BuildContext context) {  
     var textTheme = ThemeData().textTheme;
 
-    return MaterialApp(
+    return WuiApp(
       theme: WuiDefaultTheme(textTheme).light(),
       darkTheme: WuiDefaultTheme(textTheme).dark(),
-      title: 'Flutter Demo',
       home: const LoginFormPage()
     );
   }
