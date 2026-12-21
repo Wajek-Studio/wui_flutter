@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:wui_flutter/form_fields/form_field.dart';
 import 'package:wui_flutter/wui_flutter.dart';
 
 class LoginFormPage extends StatefulWidget {
@@ -9,6 +10,7 @@ class LoginFormPage extends StatefulWidget {
 }
 
 class _LoginFormPageState extends State<LoginFormPage> {
+
   @override
   Widget build(BuildContext context) {
     return WuiPage(
@@ -25,29 +27,13 @@ class _LoginFormPageState extends State<LoginFormPage> {
               const SizedBox(height: 16),
               const Text("Masukkan username dan password anda untuk memulai menggunakan aplikasi"),
               const SizedBox(height: 48),
-              const TextField(
-                decoration: InputDecoration(
-                  label: Text("Username"),
-                  border: OutlineInputBorder(),
-                  isCollapsed: true,
-                  contentPadding: EdgeInsets.symmetric(
-                    vertical: 20,
-                    horizontal: 12
-                  )
-                ),
+              const WuiFormField(
+                labelText: "Username",
               ),
               const SizedBox(height: 24),
-              const TextField(
+              const WuiFormField(
+                labelText: "Password",
                 obscureText: true,
-                decoration: InputDecoration(
-                  label: Text("Password"),
-                  border: OutlineInputBorder(),
-                  isCollapsed: true,
-                  contentPadding: EdgeInsets.symmetric(
-                    vertical: 20,
-                    horizontal: 12
-                  )
-                ),
               ),
               const SizedBox(height: 32),
               WuiFilledButton(
