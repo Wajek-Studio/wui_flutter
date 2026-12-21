@@ -1,6 +1,6 @@
 name: wui_flutter
 description: "A new wajek wui package for flutter project"
-version: 0.1.0
+version: 0.2.0
 homepage: https://github.com/mochrira/wui_flutter
 
 environment:
