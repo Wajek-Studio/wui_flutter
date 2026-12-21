@@ -66,9 +66,6 @@ class WuiDialog extends StatelessWidget {
                 children: buttons.asMap().map(
                   (index, caption) => MapEntry(index, 
                     TextButton(
-                      style: WuiButtonSizes.small(context).merge(
-                        defaultIndex == index ? WuiTextButtonStyle.primary(context) : WuiTextButtonStyle.normal(context)
-                      ),
                       child: Text(caption),
                       onPressed: () {
                         Navigator.pop(context, index);

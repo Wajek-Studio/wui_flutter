@@ -24,7 +24,6 @@ export 'themes/default.dart';
 // export 'styles/theme.dart';
 export 'styles/typography.dart';
 export 'styles/colors.dart';
-export 'styles/buttons.dart';
 
 export 'app/app.dart';
 export 'page/page.dart';
@@ -46,7 +45,7 @@ export 'slivers/sliver_view.dart';
 
 export 'modals/modal.dart';
 
-export 'buttons/button.dart';
+export 'buttons/filled_button.dart';
 export 'buttons/button_fab.dart';
 
 export 'form_fields/text_field.dart';
