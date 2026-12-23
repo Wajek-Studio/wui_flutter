@@ -2,6 +2,8 @@ import 'package:flutter/material.dart';
 
 class WuiTypography {
 
+  
+
   static get displayLarge => const TextStyle(
     fontWeight: FontWeight.normal,
     fontSize: 57,
@@ -14,6 +16,104 @@ class WuiTypography {
     fontSize: 57,
     height: 64,
     letterSpacing: -0.25
+  );
+
+  static get displayMediumEm => const TextStyle(
+    fontWeight: FontWeight.w500,
+    fontSize: 45,
+    height: 52,
+    letterSpacing: 0
+  );
+
+  static get displaySmallEm => const TextStyle(
+    fontWeight: FontWeight.w500,
+    fontSize: 36,
+    height: 44,
+    letterSpacing: 0
+  );
+
+  static get headingLargeEm => const TextStyle(
+    fontWeight: FontWeight.w500,
+    fontSize: 32,
+    height: 40,
+    letterSpacing: 0
+  );
+
+  static get headingMediumEm => const TextStyle(
+    fontWeight: FontWeight.w500,
+    fontSize: 28,
+    height: 36,
+    letterSpacing: 0
+  );
+
+  static get headingSmallEm => const TextStyle(
+    fontWeight: FontWeight.w500,
+    fontSize: 24,
+    height: 32,
+    letterSpacing: 0
+  );
+
+  static get bodyLargeEm => const TextStyle(
+    fontWeight: FontWeight.w500,
+    fontSize: 16,
+    height: 24,
+    letterSpacing: 0.5
+  );
+
+  static get bodyMediumEm => const TextStyle(
+    fontWeight: FontWeight.w500,
+    fontSize: 14,
+    height: 20,
+    letterSpacing: 0.25
+  );
+
+  static get bodySmallEm => const TextStyle(
+    fontWeight: FontWeight.w500,
+    fontSize: 12,
+    height: 16,
+    letterSpacing: 0.4
+  );
+
+  static get labelLargeEm => const TextStyle(
+    fontWeight: FontWeight.w500,
+    fontSize: 14,
+    height: 20,
+    letterSpacing: 0.1
+  );
+
+  static get labelMediumEm => const TextStyle(
+    fontWeight: FontWeight.bold,
+    fontSize: 12,
+    height: 16,
+    letterSpacing: 0.5
+  );
+
+  static get labelSmallEm => const TextStyle(
+    fontWeight: FontWeight.bold,
+    fontSize: 11,
+    height: 16,
+    letterSpacing: 0.5
+  );
+
+  static get titleLargeEm => const TextStyle(
+    fontWeight: FontWeight.w500,
+    fontSize: 22,
+    height: 28,
+    letterSpacing: 0
+  );
+
+  static get titleMediumEm => const TextStyle(
+    fontWeight: FontWeight.w500,
+    fontSize: 16,
+    height: 24,
+    letterSpacing: 0.15
+  );
+
+  static get titleSmallEm => const TextStyle(
+    fontWeight: FontWeight.bold,
+    fontSize: 14,
+    height: 20,
+    letterSpacing: 0.1
   );
 
   static get defaultTextStyle => const TextStyle(
