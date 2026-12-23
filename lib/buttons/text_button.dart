@@ -17,7 +17,7 @@ class WuiTextButton extends StatelessWidget {
     this.onPressed
   });
 
-  ButtonStyle _getColorStyle(BuildContext context) {
+  static ButtonStyle getColorStyle(BuildContext context, WuiButtonColor color) {
     switch(color) {
       case WuiButtonColor.error: return ButtonStyle(
         side: const WidgetStatePropertyAll(BorderSide.none),
@@ -54,7 +54,7 @@ class WuiTextButton extends StatelessWidget {
 
   ButtonStyle _getStyle(BuildContext context) {
     var style = WuiButtonSizes.get(size);
-    style = style.merge(_getColorStyle(context));
+    style = style.merge(getColorStyle(context, color));
     return style;
   }
 

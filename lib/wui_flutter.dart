@@ -29,8 +29,11 @@ export 'buttons/button_fab.dart';
 export 'buttons/button_enums.dart';
 export 'buttons/button_sizes.dart';
 export 'buttons/filled_button.dart';
+export 'buttons/filled_icon_button.dart';
 export 'buttons/outlined_button.dart';
+export 'buttons/outlined_icon_button.dart';
 export 'buttons/text_button.dart';
+export 'buttons/text_icon_button.dart';
 
 export 'app/app.dart';
 export 'page/page.dart';
@@ -52,7 +55,7 @@ export 'slivers/sliver_view.dart';
 
 export 'modals/modal.dart';
 
-
-
 export 'form_fields/text_field.dart';
 export 'form_fields/select_field.dart';
+
+export 'number_stepper/number_stepper.dart';

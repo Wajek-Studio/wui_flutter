@@ -2,6 +2,20 @@ import 'package:flutter/material.dart';
 
 class WuiTypography {
 
+  static get displayLarge => const TextStyle(
+    fontWeight: FontWeight.normal,
+    fontSize: 57,
+    height: 64,
+    letterSpacing: -0.25
+  );
+
+  static get displayLargeEm => const TextStyle(
+    fontWeight: FontWeight.w500,
+    fontSize: 57,
+    height: 64,
+    letterSpacing: -0.25
+  );
+
   static get defaultTextStyle => const TextStyle(
     fontFamily: 'Inter',
     fontWeight: FontWeight.w400
