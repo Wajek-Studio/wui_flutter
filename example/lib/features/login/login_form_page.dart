@@ -1,3 +1,4 @@
+import 'package:example/features/home/home_page.dart';
 import 'package:flutter/material.dart';
 import 'package:wui_flutter/form_fields/form_field.dart';
 import 'package:wui_flutter/wui_flutter.dart';
@@ -41,7 +42,12 @@ class _LoginFormPageState extends State<LoginFormPage> {
                 color: WuiButtonColor.primary,
                 child: const Text("Masuk"),
                 onPressed: () {
-                
+                  Navigator.pushReplacement(
+                    context,
+                    MaterialPageRoute(
+                      builder: (_) => const HomePage(),
+                    ),
+                  );
                 }
               )
             ],
