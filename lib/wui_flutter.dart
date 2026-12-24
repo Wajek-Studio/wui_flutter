@@ -53,6 +53,7 @@ export 'list/list_tile_base.dart';
 export 'list/list_tile_two_line.dart';
 export 'list/list_tile_three_line.dart';
 export 'list/list_tile.dart';
+export 'list/label_value_list_tile.dart';
 
 export 'slivers/sliver_app_bar.dart';
 export 'slivers/sliver_list.dart';
